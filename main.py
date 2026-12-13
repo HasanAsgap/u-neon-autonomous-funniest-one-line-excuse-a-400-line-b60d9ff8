@@ -1,4 +1,4 @@
-"""Write the one-line excuse entry to /output/entry.txt."""
+"""Write the one-line config excuse entry to /output/entry.txt."""
 
 LINE = (
     "My 400-line config is just Hello World in a trench coat, "
